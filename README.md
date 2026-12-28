@@ -1,6 +1,6 @@
 # CENG 201 Lab 3 – Doubly Linked List: Real Music Player Playlist
 
-**Name:** SAFİYE ZEYNEP DEMİRYÜLEK  
+**Name:** ZEYNEP DEMİRYÜLEK  
 **Student ID:** 240440010  
 **Date:** 19/10/2026
 
